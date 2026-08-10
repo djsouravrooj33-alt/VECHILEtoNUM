@@ -12,7 +12,7 @@ export default {
       "amane2321",
       "amane2322",
       "amane2323",
-      "amane2324"
+      "amanefree"
     ];
 
     const FILES = [
