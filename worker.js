@@ -56,8 +56,25 @@ export default {
         );
       }
 
-      const jsonUrl =
-        "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/vechile%202320.json";
+      const FILES = [
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01AC_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01AD_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01AE_mobiles%20(1).json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01HC_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01JC_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/AS01KC_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/ASO1AZ.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/ASO1VECHILE.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/MH_HITS_20260319_150727_part9.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/SK02T_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/MZ01T_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/MZ01H_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/WB01AR_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/WB01AH.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/UP11AA.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/WB01AS_mobiles.json",
+  "https://raw.githubusercontent.com/djsouravrooj33-alt/VECHILEtoNUM/main/vechile%202320.json"
+];
 
       const res = await fetch(jsonUrl);
 
