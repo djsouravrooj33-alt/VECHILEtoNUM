@@ -7,12 +7,12 @@ export default {
     };
 
     const API_KEYS = [
-      "amane001",
-      "amane002",
-      "amane003",
-      "amane004",
-      "amane005",
-      "amane006"
+      "amane_2320",
+      "amane2320",
+      "amane2321",
+      "amane2322",
+      "amane2323",
+      "amane2324"
     ];
 
     const FILES = [
