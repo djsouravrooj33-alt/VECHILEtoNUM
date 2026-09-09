@@ -47,7 +47,7 @@ export default {
         return new Response(
           JSON.stringify({
             status: false,
-            message: "Invalid API Key",
+            message: "Invalid API Key, key need to dm @amane_loyal_me",
             developer: "@amane_friends"
           }, null, 2),
           {
