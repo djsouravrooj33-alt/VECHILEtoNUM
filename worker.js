@@ -11,7 +11,7 @@ export default {
       "amane2320",
       "amane2321",
       "amane2322",
-      "amane2323",
+      "bhesanda",
       "amane2324"
     ];
 
